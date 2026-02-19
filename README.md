@@ -1,0 +1,2 @@
+# Airline-Route-Profitability-Analysis-Power-BI-Business-Intelligence-Portfolio-Project
+This project delivers a two-page interactive Power BI report analysing the full-year flight-level financial performance of a major Middle Eastern carrier operating out of Dubai International (DXB). The dataset covers 7,974 flights across 30 routes — short, medium, and long haul — with 14 granular cost categories per flight.
