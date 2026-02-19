@@ -194,6 +194,6 @@ Skills demonstrated:
 - DAX measure development (DIVIDE, COUNTROWS, FILTER, conditional logic)
 - Multi-page report architecture with drill-through navigation
 - Conditional formatting driven by DAX measures
-- Business insight extraction and written narrativ
+- Business insight extraction and written narrative
 
- Dataset is simulated for portfolio purposes. All figures represent modelled airline financial data and do not reflect any real carrier's performance.
+ 
